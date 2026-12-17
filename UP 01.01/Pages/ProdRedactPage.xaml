@@ -1,0 +1,93 @@
+﻿<Page x:Class="UP_01._01.Pages.ProdRedactPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:UP_01._01.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ProdRedactPage">
+
+    <Page.Resources>
+        <ResourceDictionary Source="/Style.xaml"/>
+    </Page.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+
+        <Button x:Name="BackBTN" Content="Назад" Grid.Row="1" Click="BackBTN_Click" VerticalAlignment="Top" Margin="10"/>
+
+        <Grid Grid.Column="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Label Grid.Row="0" Grid.Column="0" Content="ID: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="IdTB" Grid.Row="0" Grid.Column="1"/>
+
+            <Label Grid.Row="1" Grid.Column="0" Content="Название: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <ComboBox x:Name="NameCB" Grid.Row="1" Grid.Column="1"/>
+
+            <Label Grid.Row="2" Grid.Column="0" Content="Измеряется в: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <TextBox x:Name="UnitTB" Grid.Row="2" Grid.Column="1"/>
+
+            <Label Grid.Row="3" Grid.Column="0" Content="Цена: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <TextBox x:Name="PriceTB" Grid.Row="3" Grid.Column="1"/>
+
+            <Label Grid.Row="4" Grid.Column="0" Content="Поставщик: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <ComboBox Grid.Row="4" Grid.Column="1" x:Name="SuppCB"/>
+
+            <Label Grid.Row="5" Grid.Column="0" Content="Производитель: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <ComboBox Grid.Row="5" Grid.Column="1" x:Name="ManufactCB"/>
+
+            <Label Grid.Row="6" Grid.Column="0" Content="Категория: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <ComboBox Grid.Row="6" Grid.Column="1" x:Name="CategoryCB"/>
+
+            <Label Grid.Row="7" Grid.Column="0" Content="Скидка: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <TextBox x:Name="DiscTB" Grid.Row="7" Grid.Column="1"/>
+
+            <Label Grid.Row="8" Grid.Column="0" Content="Размер: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <ComboBox x:Name="SizeCB" Grid.Row="8" Grid.Column="1" SelectionChanged="SizeCB_SelectionChanged"/>
+
+            <Label Grid.Row="9" Grid.Column="0" Content="Кол-во: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <TextBox x:Name="AmountTB" Grid.Row="9" Grid.Column="1" />
+
+            <Label Grid.Row="10" Grid.Column="0" Content="Описание: " VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            <TextBox x:Name="DescTB" Grid.Row="10" Grid.Column="1"/>
+
+
+            <Button x:Name="SaveBTN" Grid.Row="10" Grid.Column="2" Content="Сохранить" Click="SaveBTN_Click"/>
+
+            <Button x:Name="DelBTN" Grid.Row="8" Grid.Column="2" Content="Удалить" Click="DelBTN_Click"/>
+
+        </Grid>
+
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Image x:Name="AvatarImage" Width="175" Height="150" Margin="5" Source="/Images/picture.png">
+
+            </Image>
+            <Button x:Name="PicBTN" Content="Выбрать фото" Click="PicBTN_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Page>

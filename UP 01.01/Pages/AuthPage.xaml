@@ -1,0 +1,29 @@
+﻿<Page x:Class="UP_01._01.Pages.AuthPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:UP_01._01.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AuthPage">
+    <Page.Resources>
+        <ResourceDictionary Source="/Style.xaml"/>
+    </Page.Resources>
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Магазин обуви" FontSize="30"  HorizontalAlignment="Center"/>
+            <StackPanel>
+                <TextBlock Text="Логин" FontSize="20"/>
+                <TextBox x:Name="LoginTB" Width="150" TextChanged="LoginTB_TextChanged" />
+            </StackPanel>
+            <StackPanel>
+                <TextBlock Text="Пароль" FontSize="20"/>
+                <TextBox x:Name="PassTB" Width="150" TextChanged="LoginTB_TextChanged"/>
+            </StackPanel>
+            <Button x:Name="AuthBTN" Margin="10" Content="Авторизоваться" IsEnabled="False" Click="AuthBTN_Click"/>
+            <Button x:Name="GuestBTN" Content="Войти как гость" Click="GuestBTN_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>

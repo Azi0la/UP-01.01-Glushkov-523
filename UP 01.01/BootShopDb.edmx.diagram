@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="741452d37e684072826280fe6eaa41b9" Name="Diagram1">
+        <EntityTypeShape EntityType="KoshmarModel.Categories" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Manufacturers" Width="1.5" PointX="0.75" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.OrderProducts" Width="1.5" PointX="5.25" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.PVZs" Width="1.5" PointX="0.75" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Roles" Width="1.5" PointX="1.5" PointY="23" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Sizes" Width="1.5" PointX="3" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Statuses" Width="1.5" PointX="0.75" PointY="17.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Suppliers" Width="1.5" PointX="0.75" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Types" Width="1.5" PointX="0.75" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="KoshmarModel.Users" Width="1.5" PointX="0.75" PointY="19.625" IsExpanded="true" />
+        <AssociationConnector Association="KoshmarModel.FK_Users_Roles" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="KoshmarModel.ProductSizes" Width="1.5" PointX="8.25" PointY="5.625" />
+        <AssociationConnector Association="KoshmarModel.FK_ProductSizes_Sizes" />
+        <EntityTypeShape EntityType="KoshmarModel.Orders" Width="1.5" PointX="3" PointY="0.75" />
+        <EntityTypeShape EntityType="KoshmarModel.Products" Width="1.5" PointX="3" PointY="5.125" />
+        <AssociationConnector Association="KoshmarModel.FK_Products_Categories" />
+        <AssociationConnector Association="KoshmarModel.FK_Products_Manufacturers" />
+        <AssociationConnector Association="KoshmarModel.FK_OrderProducts_Orders" />
+        <AssociationConnector Association="KoshmarModel.FK_OrderProducts_Products" />
+        <AssociationConnector Association="KoshmarModel.FK_Orders_PVZs" />
+        <AssociationConnector Association="KoshmarModel.FK_Orders_Statuses" />
+        <AssociationConnector Association="KoshmarModel.FK_Orders_Users" />
+        <AssociationConnector Association="KoshmarModel.FK_Products_Suppliers" />
+        <AssociationConnector Association="KoshmarModel.FK_Products_Types" />
+        <AssociationConnector Association="KoshmarModel.FK_ProductSizes_Products" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
