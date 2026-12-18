@@ -156,8 +156,22 @@ namespace UP_01._01.Pages
                 }
                 else
                 {
+                    var relatedSizes = Core.Context.ProductSizes
+           .Where(p => p.ProductID == prod.ID)
+           .ToList();
+
+                    Core.Context.ProductSizes.RemoveRange(relatedSizes);
+
                     Core.Context.Products.Remove(prod);
+
                     Core.Context.SaveChanges();
+
+                    MessageBox.Show(
+                        "Товар успешно удалён!",
+                        "Успех",
+                        MessageBoxButton.OK,
+                        MessageBoxImage.Information);
+
                 }
                 NavigationService.Navigate(new CatalogPage());
             }
