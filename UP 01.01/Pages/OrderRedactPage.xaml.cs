@@ -79,7 +79,10 @@ namespace UP_01._01.Pages
 
 
             order.UserID = Core.user.ID;
-            Core.Context.Orders.Add(order);
+            if (order.ID == 0)
+            {
+                Core.Context.Orders.Add(order);
+            }
 
             Core.Context.SaveChanges();
             MessageBox.Show("Заказ сохранен!", "Успех", MessageBoxButton.OK, MessageBoxImage.Information);

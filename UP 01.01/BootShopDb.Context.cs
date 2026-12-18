@@ -25,7 +25,6 @@ namespace UP_01._01
             throw new UnintentionalCodeFirstException();
         }
     
-        public virtual DbSet<Categories> Categories { get; set; }
         public virtual DbSet<Manufacturers> Manufacturers { get; set; }
         public virtual DbSet<OrderProducts> OrderProducts { get; set; }
         public virtual DbSet<PVZs> PVZs { get; set; }
@@ -38,6 +37,7 @@ namespace UP_01._01
         public virtual DbSet<Users> Users { get; set; }
         public virtual DbSet<ProductSizes> ProductSizes { get; set; }
         public virtual DbSet<Orders> Orders { get; set; }
+        public virtual DbSet<Categories> Categories { get; set; }
         public virtual DbSet<Products> Products { get; set; }
     }
 }

@@ -13,6 +13,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using WSUniversalLib;
 
 namespace UP_01._01.Pages
 {
@@ -39,7 +40,7 @@ namespace UP_01._01.Pages
             DataContext = prod;
             if (prod != null)
             {
-                string imagePath = System.IO.Path.Combine(Environment.CurrentDirectory, "Images", prod.Photo);
+                string imagePath = System.IO.Path.Combine(Environment.CurrentDirectory, "Images", prod.IsPicEnabled);
                 if (File.Exists(imagePath))
                 {
                     AvatarImage.Source = new BitmapImage(new Uri(imagePath));
@@ -64,6 +65,7 @@ namespace UP_01._01.Pages
             SuppCB.ItemsSource = suppliers.Select(s => s.Name);
             NameCB.ItemsSource = types.Select(s => s.TypeName);
             SizeCB.ItemsSource = size.Select(s => s.Size);
+
         }
 
         private void BackBTN_Click(object sender, RoutedEventArgs e)
@@ -148,7 +150,7 @@ namespace UP_01._01.Pages
             if (prod.ID == 0) return;
             if (MessageBox.Show("Удалить этот товар?", "Подтверждение", MessageBoxButton.YesNo, MessageBoxImage.Warning) == MessageBoxResult.Yes)
             {
-                if (orderProds.FirstOrDefault(w => w.ID == prod.ID) != null)
+                if (Core.Context.OrderProducts.Any(w => w.ProductID == prod.ID))
                 {
                     MessageBox.Show("Нельзя удалить товар, так как он находится в заказе");
                 }

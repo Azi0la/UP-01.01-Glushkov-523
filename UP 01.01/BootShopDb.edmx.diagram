@@ -5,7 +5,6 @@
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
       <Diagram DiagramId="741452d37e684072826280fe6eaa41b9" Name="Diagram1">
-        <EntityTypeShape EntityType="KoshmarModel.Categories" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
         <EntityTypeShape EntityType="KoshmarModel.Manufacturers" Width="1.5" PointX="0.75" PointY="7.125" IsExpanded="true" />
         <EntityTypeShape EntityType="KoshmarModel.OrderProducts" Width="1.5" PointX="5.25" PointY="3.75" IsExpanded="true" />
         <EntityTypeShape EntityType="KoshmarModel.PVZs" Width="1.5" PointX="0.75" PointY="14.75" IsExpanded="true" />
@@ -20,14 +19,15 @@
         <EntityTypeShape EntityType="KoshmarModel.ProductSizes" Width="1.5" PointX="8.25" PointY="5.625" />
         <AssociationConnector Association="KoshmarModel.FK_ProductSizes_Sizes" />
         <EntityTypeShape EntityType="KoshmarModel.Orders" Width="1.5" PointX="3" PointY="0.75" />
-        <EntityTypeShape EntityType="KoshmarModel.Products" Width="1.5" PointX="3" PointY="5.125" />
-        <AssociationConnector Association="KoshmarModel.FK_Products_Categories" />
-        <AssociationConnector Association="KoshmarModel.FK_Products_Manufacturers" />
         <AssociationConnector Association="KoshmarModel.FK_OrderProducts_Orders" />
-        <AssociationConnector Association="KoshmarModel.FK_OrderProducts_Products" />
         <AssociationConnector Association="KoshmarModel.FK_Orders_PVZs" />
         <AssociationConnector Association="KoshmarModel.FK_Orders_Statuses" />
         <AssociationConnector Association="KoshmarModel.FK_Orders_Users" />
+        <EntityTypeShape EntityType="KoshmarModel.Categories" Width="1.5" PointX="3.75" PointY="11.5" />
+        <EntityTypeShape EntityType="KoshmarModel.Products" Width="1.5" PointX="6" PointY="10" />
+        <AssociationConnector Association="KoshmarModel.FK_Products_Categories1" />
+        <AssociationConnector Association="KoshmarModel.FK_Products_Manufacturers" />
+        <AssociationConnector Association="KoshmarModel.FK_OrderProducts_Products" />
         <AssociationConnector Association="KoshmarModel.FK_Products_Suppliers" />
         <AssociationConnector Association="KoshmarModel.FK_Products_Types" />
         <AssociationConnector Association="KoshmarModel.FK_ProductSizes_Products" />

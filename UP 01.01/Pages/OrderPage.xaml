@@ -43,9 +43,12 @@
 
                         <StackPanel Grid.Column="0" VerticalAlignment="Top">
                             <TextBlock Text="{Binding Articule, StringFormat= Заказ: {0}}"/>
-                            <TextBlock Text="{Binding Status.Name, StringFormat= Статус: {0}}"/>
-                            <TextBlock Text="{Binding Pvz.Name, StringFormat= Адрес: {0}}"/>
-                            <TextBlock Text="{Binding OrderDate, StringFormat= Создан: {0}}"/>
+                            <TextBlock Text="{Binding Statuses.Name,
+                                StringFormat=Статус: {0}}"/>
+                            <TextBlock Text="{Binding PVZs.Address,
+                                StringFormat=Адрес: {0}}"/>
+                            <TextBlock Text="{Binding DeliveryDate,
+                                StringFormat=Дата прибытия: {0}}"/>
                         </StackPanel>
 
                         <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">

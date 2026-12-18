@@ -208,7 +208,12 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\WSUniversalLib\WSUniversalLib.csproj">
+      <Project>{e2997327-a1e0-4564-875d-50727d63409b}</Project>
+      <Name>WSUniversalLib</Name>
+    </ProjectReference>
+  </ItemGroup>
   <ItemGroup>
     <Content Include="BootShopDb.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
